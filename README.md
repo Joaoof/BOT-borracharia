@@ -66,6 +66,11 @@ Caminhos comuns:
 npm start
 ```
 
+Se necessário, informe o caminho do Chrome via variável de ambiente:
+```bash
+CHROME_PATH=/usr/bin/google-chrome npm start
+```
+
 5. Escaneie o QR Code que aparecerá no terminal com seu WhatsApp
 
 ## 📱 Como Usar
@@ -202,6 +207,9 @@ browserArgs: [
 
 ```bash
 npm start          # Inicia o bot
+npm run dev        # Inicia em modo desenvolvimento
+npm run build      # Compila TypeScript para JavaScript
+npm run typecheck  # Valida tipagem sem gerar arquivos
 npm test           # Executa testes (se configurados)
 ```
 
@@ -216,6 +224,11 @@ npm test           # Executa testes (se configurados)
 - Verifique se o número é de um contato individual (não grupo)
 - Confirme que a sessão do WhatsApp está ativa
 - Veja os logs no console para erros
+
+### Erro ao iniciar com `sharp`/`libvips`
+- Execute `npm install --include=optional`
+- No Linux, instale a biblioteca: `sudo apt-get install -y libvips`
+- Tente iniciar novamente com `npm start`
 
 ### Erro ao enviar imagens
 - Verifique se as URLs das imagens estão acessíveis
